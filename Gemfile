@@ -4,9 +4,6 @@ source 'https://rubygems.org'
 
 gemspec
 
-gem 'sleeping_king_studios-tools',
-  git: 'https://github.com/sleepingkingstudios/sleeping_king_studios-tools'
-
 group :development, :test do
   gem 'byebug', '~> 12.0'
   gem 'irb', '~> 1.16'
@@ -17,8 +14,8 @@ group :development, :test do
   gem 'rspec', '~> 3.13'
   gem 'rspec-sleeping_king_studios', '~> 2.8', '>= 2.8.4'
 
-  gem 'rubocop',       '~> 1.92'
-  gem 'rubocop-rspec', '~> 3.10'
+  gem 'rubocop',       '~> 1.93'
+  gem 'rubocop-rspec', '~> 3.11'
 
   gem 'simplecov', '~> 1.3'
 end

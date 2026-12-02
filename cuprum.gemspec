@@ -14,8 +14,8 @@ Gem::Specification.new do |gem|
     management.
   DESCRIPTION
   gem.description = description.strip.gsub(/\n +/, ' ')
-  gem.authors     = ['Rob "Merlin" Smith']
-  gem.email       = ['merlin@sleepingkingstudios.com']
+  gem.authors     = ['Rob Smith']
+  gem.email       = ['rob.smith@sleepingkingstudios.com']
   gem.homepage    = 'http://sleepingkingstudios.com'
   gem.license     = 'MIT'
 
@@ -34,5 +34,5 @@ Gem::Specification.new do |gem|
     '*.md'
   ]
 
-  gem.add_runtime_dependency 'sleeping_king_studios-tools', '~> 1.3'
+  gem.add_runtime_dependency 'sleeping_king_studios-tools', '~> 1.4'
 end
