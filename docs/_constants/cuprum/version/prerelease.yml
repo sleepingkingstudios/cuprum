@@ -3,9 +3,9 @@ name: Cuprum::Version::PRERELEASE
 parent_path: cuprum/version
 slug: prerelease
 short_description: Prerelease version.
-value: ":rc"
+value: nil
 data_path: cuprum/version/prerelease
 metadata:
   api: private
 version: "*"
-checksum: 4VPAJE2RHWq9tQ53ppEgpw==
+checksum: IPwgOSRFACpAovq72sacDw==
