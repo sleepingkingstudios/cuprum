@@ -127,15 +127,8 @@ module Cuprum::Utils
     end
 
     # (see Cuprum::Processing#call)
-    def call(*args, **kwargs, &)
-      if kwargs.empty?
-        Cuprum::Utils::InstanceSpy.send(:call_spies_for, self, *args, &)
-      else
-        # simplecov:disable
-        Cuprum::Utils::InstanceSpy
-          .send(:call_spies_for, self, *args, **kwargs, &)
-        # simplecov:enable
-      end
+    def call(...)
+      Cuprum::Utils::InstanceSpy.send(:call_spies_for, self, ...)
 
       super
     end
