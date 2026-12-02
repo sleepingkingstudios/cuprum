@@ -1,0 +1,36 @@
+---
+name: Cuprum::Errors::MultipleErrors#initialize
+parent_path: cuprum/errors/multiple-errors
+signature: 'initialize(errors:, backtrace: nil, message: nil)'
+slug: initialize
+constructor: true
+data_path: cuprum/errors/multiple-errors/i-initialize
+params:
+- description: the wrapped errors.
+  name: errors
+  type:
+  - name: Array
+    items:
+    - name: Cuprum::Error
+      path: cuprum/error
+- description: |-
+    if true, captures a backtrace from
+    Kernel.caller.
+  name: backtrace
+  type:
+  - name: 'true'
+  - name: 'false'
+  default: nil
+- description: |-
+    optional message describing the nature of the
+    error.
+  name: message
+  type:
+  - name: String
+  default: nil
+returns:
+- description: a new instance of MultipleErrors
+  type:
+  - name: MultipleErrors
+version: '1.4'
+checksum: 4TSIHtBGK8uLamNloIDnVg==

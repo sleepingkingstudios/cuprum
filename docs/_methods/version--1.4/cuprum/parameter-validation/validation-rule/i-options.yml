@@ -1,0 +1,14 @@
+---
+name: Cuprum::ParameterValidation::ValidationRule#options
+parent_path: cuprum/parameter-validation/validation-rule
+signature: options
+slug: options
+constructor: false
+data_path: cuprum/parameter-validation/validation-rule/i-options
+returns:
+- description: the current value of options
+  type:
+  - name: Object
+short_description: Returns the value of attribute options
+version: '1.4'
+checksum: 9P9eRZ5lzN0xp63c4pIqvA==

@@ -1,0 +1,27 @@
+---
+name: Cuprum::Errors::OperationNotCalled#initialize
+parent_path: cuprum/errors/operation-not-called
+signature: 'initialize(operation:, backtrace: nil)'
+slug: initialize
+constructor: true
+data_path: cuprum/errors/operation-not-called/i-initialize
+params:
+- description: The uncalled operation.
+  name: operation
+  type:
+  - name: Cuprum::Operation
+    path: cuprum/operation
+- description: |-
+    if true, captures a backtrace from
+    Kernel.caller.
+  name: backtrace
+  type:
+  - name: 'true'
+  - name: 'false'
+  default: nil
+returns:
+- description: a new instance of OperationNotCalled
+  type:
+  - name: OperationNotCalled
+version: '1.4'
+checksum: tfaySCoCBymruvARLH4mBw==
