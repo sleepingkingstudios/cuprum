@@ -181,11 +181,7 @@ module Cuprum
         (@command_definitions ||= {})[command_name] = metadata
 
         define_method(command_name) do |*args, **kwargs|
-          if kwargs.empty?
-            instance_exec(*args, &builder)
-          else
-            instance_exec(*args, **kwargs, &builder)
-          end
+          instance_exec(*args, **kwargs, &builder)
         end
       end
 
@@ -202,11 +198,7 @@ module Cuprum
 
       def define_command_method(method_name, command_class)
         define_method(method_name) do |*args, **kwargs, &block|
-          if kwargs.empty?
-            build_command(command_class, *args, &block)
-          else
-            build_command(command_class, *args, **kwargs, &block)
-          end
+          build_command(command_class, *args, **kwargs, &block)
         end
       end
 
@@ -216,11 +208,7 @@ module Cuprum
         define_method(method_name) do |*args, **kwargs, &block|
           command_class = const_get(const_name)
 
-          if kwargs.empty?
-            build_command(command_class, *args, &block)
-          else
-            build_command(command_class, *args, **kwargs, &block)
-          end
+          build_command(command_class, *args, **kwargs, &block)
         end
       end
 
@@ -287,12 +275,8 @@ module Cuprum
 
     private
 
-    def build_command(command_class, *args, **kwargs, &)
-      if kwargs.empty?
-        command_class.new(*args, &)
-      else
-        command_class.new(*args, **kwargs, &)
-      end
+    def build_command(command_class, ...)
+      command_class.new(...)
     end
 
     def normalize_command_name(command_name)

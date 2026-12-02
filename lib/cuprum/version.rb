@@ -10,11 +10,11 @@ module Cuprum
     # Major version.
     MAJOR = 1
     # Minor version.
-    MINOR = 4
+    MINOR = 5
     # Patch version.
     PATCH = 0
     # Prerelease version.
-    PRERELEASE = nil
+    PRERELEASE = :alpha
     # Build metadata.
     BUILD = nil
 

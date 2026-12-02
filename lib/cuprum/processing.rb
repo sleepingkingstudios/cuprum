@@ -95,13 +95,8 @@ module Cuprum
     #
     #   @yield If a block argument is given, it will be passed to the
     #     implementation.
-    def call(*args, **kwargs, &)
-      value =
-        if kwargs.empty?
-          process(*args, &)
-        else
-          process(*args, **kwargs, &)
-        end
+    def call(...)
+      value = process(...)
 
       return value.to_cuprum_result if value_is_result?(value)
 

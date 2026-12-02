@@ -145,27 +145,27 @@ module Cuprum
 
       private
 
-      def build_block_validation(name, **options, &)
+      def build_block_validation(name, **, &)
         type = ValidationRule::BLOCK_VALIDATION_TYPE
 
-        ValidationRule.new(name:, type:, as: name.to_s, **options, &)
+        ValidationRule.new(name:, type:, as: name.to_s, **, &)
       end
 
-      def build_method_validation(name, method_name, **options)
+      def build_method_validation(name, method_name, **)
         type = ValidationRule::NAMED_VALIDATION_TYPE
 
-        ValidationRule.new(name:, type:, as: name.to_s, method_name:, **options)
+        ValidationRule.new(name:, type:, as: name.to_s, method_name:, **)
       end
 
-      def build_named_validation(name, **options)
+      def build_named_validation(name, **)
         type = ValidationRule::NAMED_VALIDATION_TYPE
 
-        ValidationRule.new(name:, type:, as: name.to_s, **options)
+        ValidationRule.new(name:, type:, as: name.to_s, **)
       end
 
-      def build_type_validation(name, type, **options)
+      def build_type_validation(name, type, **)
         unless type.is_a?(Module)
-          return ValidationRule.new(name:, type:, as: name.to_s, **options)
+          return ValidationRule.new(name:, type:, as: name.to_s, **)
         end
 
         ValidationRule.new(
@@ -173,7 +173,7 @@ module Cuprum
           type:     :instance_of,
           as:       name.to_s,
           expected: type,
-          **options
+          **
         )
       end
 
