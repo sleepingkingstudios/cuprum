@@ -1,0 +1,11 @@
+---
+name: Cuprum::Version::BUILD
+parent_path: cuprum/version
+slug: build
+short_description: Build metadata.
+value: nil
+data_path: cuprum/version/build
+metadata:
+  api: private
+version: '1.4'
+checksum: ZqTunl7yg13yH1Xos1Gvfw==
