@@ -21,7 +21,7 @@ defaults:
   values:
     encoding: 'utf-8'
     layout: 'page'
-    title: 'SleepingKingStudios::Docs'
+    title: 'Cuprum'
 exclude:
   - /vendor
 markdown: kramdown

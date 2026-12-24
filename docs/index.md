@@ -23,19 +23,13 @@ Require `Cuprum` in your code:
 require 'cuprum'
 ```
 
-To ensure that error message definitions are loaded, call the `Cuprum` initializer:
+To ensure that error message definitions are loaded, call the `Cuprum` initializer in the entry point to your application. This can be a `bin` script, a `config/application.rb` file, a `spec_helper.rb`, and so on.
 
-- In the [initializer](./initializer) for your project:
+```ruby
+Cuprum.initializer.call
+```
 
-  ```ruby
-  module Space
-    @initializer = SleepingKingStudios::Tools::Toolbox::Initializer.new do
-      Cuprum.initializer.call
-    end
-  end
-  ```
-
-- Or, in the entry points of your application (such as a `bin` script or `spec_helper.rb`).
+Alternatively, if you are writing shared code that requires `Cuprum`, or that itself needs to load content *exactly once* but not *when the library is loaded*, you can define an initializer for your own library and call the `Cuprum` initializer inside it. See the documentation for <a href="https://www.sleepingkingstudios.com/sleeping_king_studios-tools/initializer" target="_blank">SleepingKingStudios::Tools</a> for more information.
 
 ## Reference
 
