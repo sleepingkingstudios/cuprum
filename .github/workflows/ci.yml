@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ['3.3', '3.4', '4.0']
+        ruby-version: ['3.3', '3.4', '4.0', '4.1']
 
     steps:
     - uses: actions/checkout@v6
@@ -45,7 +45,7 @@ jobs:
     # change this to (see https://github.com/ruby/setup-ruby#versioning):
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '4.0'
+        ruby-version: '4.1'
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - name: Setup RSpec configuration
       run: cp .rspec.example .rspec
@@ -63,7 +63,7 @@ jobs:
     # change this to (see https://github.com/ruby/setup-ruby#versioning):
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '4.0'
+        ruby-version: '4.1'
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - name: Setup RuboCop configuration
       run: cp .rubocop.example .rubocop

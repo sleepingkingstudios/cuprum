@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development, :test do
-  gem 'byebug', '~> 12.0'
+  gem 'byebug', '>= 12.0', '< 14'
   gem 'irb', '~> 1.16'
   gem 'readline'
 
@@ -25,6 +25,10 @@ group :docs do
   gem 'jekyll', '~> 4.3'
   gem 'jekyll-theme-dinky', '~> 0.2'
   gem 'logger', '~> 1.7'
+
+  if RUBY_VERSION >= '4.1'
+    gem 'eventmachine', git: 'https://github.com/eventmachine/eventmachine'
+  end
 
   # Use Kramdown to parse GFM-dialect Markdown.
   gem 'kramdown-parser-gfm', '~> 1.1'
